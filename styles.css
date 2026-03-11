@@ -1,0 +1,20 @@
+.cal-cleanup-hidden {
+  display: none !important;
+}
+
+.cal-cleanup-striped {
+  background: repeating-linear-gradient(
+    135deg,
+    var(--cal-stripe-color1),
+    var(--cal-stripe-color1) 4px,
+    var(--cal-stripe-color2) 4px,
+    var(--cal-stripe-color2) 8px
+  ) !important;
+  background-color: unset !important;
+}
+
+/* Ensure text stays readable on striped background */
+.cal-cleanup-striped span,
+.cal-cleanup-striped div {
+  text-shadow: 0 0 2px rgba(255, 255, 255, 0.5);
+}

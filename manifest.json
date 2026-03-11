@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Calendar Cleanup",
+  "version": "1.0.0",
+  "description": "Deduplicate shared events across Google Calendar calendars with striped multi-color indicators.",
+  "permissions": [],
+  "content_scripts": [
+    {
+      "matches": ["https://calendar.google.com/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
